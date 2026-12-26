@@ -1,0 +1,30 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Spark AI NLP, Fredericton, New Brunswick, Canada",
+      "name": "Brisson, Jean-Fran\u00e7ois",
+      "orcid": "0009-0000-9778-5374"
+    }
+  ],
+  "description": "<p>Stories stay with their people; a light person shares only with permission. Cultural continuity pilot frame: community-governed holographic mediation, consent and provenance first, disability-led accessibility. Conceptual protocol, pre-pilot, no deployment claimed. Zero external replication so far.</p>",
+  "keywords": [
+    "cultural continuity",
+    "community governance",
+    "consent",
+    "provenance",
+    "pre-pilot"
+  ],
+  "language": "eng",
+  "license": "AGPL-3.0-only",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sparkainlp-x/cultural-continuity-pilot",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Cultural Continuity Pilot",
+  "upload_type": "software",
+  "version": "1.0.0"
+}
